@@ -67,7 +67,7 @@ static int is_mechanism_1_supported(void)
 
 	orig = inport_l(PCI_ADDRESS);
 
-	outport_l(PCI_ADDRESS, 0x80000000);
+	outport_l(PCI_ADDRESS, 0x90000000);
 	value = inport_l(PCI_ADDRESS);
 	if(value == 0x80000000) {
 		return 1;
