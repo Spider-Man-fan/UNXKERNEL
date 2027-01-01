@@ -22,19 +22,19 @@
  *    ...
  */
 
-#include <fiwix/asm.h>
-#include <fiwix/kernel.h>
-#include <fiwix/mm.h>
-#include <fiwix/mman.h>
-#include <fiwix/bios.h>
-#include <fiwix/sleep.h>
-#include <fiwix/sched.h>
-#include <fiwix/devices.h>
-#include <fiwix/buffer.h>
-#include <fiwix/errno.h>
-#include <fiwix/stdio.h>
-#include <fiwix/string.h>
-#include <fiwix/blk_queue.h>
+#include <Adam/asm.h>
+#include <Adam/kernel.h>
+#include <Adam/mm.h>
+#include <Adam/mman.h>
+#include <Adam/bios.h>
+#include <Adam/sleep.h>
+#include <Adam/sched.h>
+#include <Adam/devices.h>
+#include <Adam/buffer.h>
+#include <Adam/errno.h>
+#include <Adam/stdio.h>
+#include <Adam/string.h>
+#include <Adam/blk_queue.h>
 
 #define PAGE_HASH(inode, offset)	(((__ino_t)(inode) ^ (__off_t)(offset)) % (NR_PAGE_HASH))
 #define NR_PAGES	(page_table_size / sizeof(struct page))
