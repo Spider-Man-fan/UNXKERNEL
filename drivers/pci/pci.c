@@ -5,12 +5,12 @@
  * Distributed under the terms of the Fiwix License.
  */
 
-#include <fiwix/asm.h>
-#include <fiwix/config.h>
-#include <fiwix/stdio.h>
-#include <fiwix/string.h>
-#include <fiwix/pci.h>
-#include <fiwix/mm.h>
+#include <Adam/asm.h>
+#include <Adam/config.h>
+#include <Adam/stdio.h>
+#include <Adam/string.h>
+#include <Adam/pci.h>
+#include <Adam/mm.h>
 
 #ifdef CONFIG_PCI
 struct pci_device *pci_device_table;
