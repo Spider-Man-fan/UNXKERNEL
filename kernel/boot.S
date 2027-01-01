@@ -7,8 +7,8 @@
 
 #define ASM_FILE	1
 
-#include <fiwix/segments.h>
-#include <fiwix/multiboot1.h>
+#include <Adam/segments.h>
+#include <Adam/multiboot1.h>
 
 #define MULTIBOOT_HEADER_FLAGS	MULTIBOOT_PAGE_ALIGN | MULTIBOOT_MEMORY_INFO
 
